@@ -1,0 +1,65 @@
+
+.header{
+        
+        background: rgb(141, 227, 230);
+        background-image: url(portfolio-resources/images/header_bg.png);
+        background-size: 400px;
+        background-repeat: no-repeat;
+        background-position: bottom right;
+       /* background-image: url(portfolio-resources/images/developer.png);
+       background-size: 40px;
+       background-position: left;  */
+ 
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0 0 140px;
+}
+nav ul {
+    display:flex;
+    align-items: center;
+}
+nav li{
+    
+    list-style: none;
+    margin-right: 50px;  
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+/* color section */
+.primary-color{
+    color: chocolate;
+}
+.button{
+    color: wheat;
+    background-color: chocolate;
+    font-weight: 700 ;
+    border-radius: 7px;
+    border: 
+}
+
+.profile{
+    width: 250px
+    
+}
+.banner{
+   display: flex;
+   justify-content: space-between;
+   padding: 30px 30px 0 140px;
+  
+}
+.banner-greeting{
+    margin-bottom: 0;
+}
+.banner-title{
+    margin: 1px;
+}
+
+.devoloper{
+    width: 80px;
+    paddin
+    
+}

@@ -1,0 +1,162 @@
+
+.header{
+    background-color: rgb(206, 231, 228);
+    background-image: url(../portfolio-resources/images/header_bg.png);
+    background-size: 270px;
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    padding: 30px 20px 0 120px;
+
+}
+    
+    
+
+.primary-color{
+    color: chocolate;
+    
+}
+.mary{
+    font-weight: 800;
+    font-size: larger;
+}
+
+nav{
+    
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 60px;
+
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    
+}
+nav li{
+    list-style: none;
+    margin-right: 50px;
+}
+nav a{
+    text-decoration: none;
+}
+.button{
+    color: wheat;
+    background-color: chocolate;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+
+.profile {
+    width:200px
+}
+
+.banner{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.banner-greeting{
+ 
+  margin-bottom:  0px;
+}
+.banner-title{
+   
+margin-top:  5px;;
+}
+
+.title{
+    text-align: center;
+    background-color: rgb(190, 226, 214);
+    padding: 10px ;
+    margin: 50px 120px 50px 120px;
+}
+.div-info{
+    display: flex;
+    justify-content: space-around;
+  
+}
+
+.about-title{
+margin-bottom:0 ;
+}
+.about-descripsion{
+margin-top: 5px;
+}
+
+.whatido{
+    display: flex;
+    margin-bottom: px;
+}
+
+/* masum */
+/* about me */
+.masum{
+    text-align: center;
+    margin: 30px 8%;
+}
+
+
+
+ /* image and product section */
+.manik{
+display: flex;
+margin: 20px 60px;
+gap: 20px;
+}
+.pp55{
+    color: grey;
+}
+
+
+       
+
+/* resume section style */
+
+.section-title{
+    text-align: center;
+}
+.section-container{
+    text-align: left;
+    display: flex;
+    gap: 20px;
+    margin: 40px 50px ;
+}
+.resume-item-title{
+    margin-bottom: 0;
+
+}
+.resume-item-info{
+    margin-top: 8px;
+    color: grey;
+}
+.resume-item-description{
+    color: grey;
+}
+
+/* resume-download-section */
+.mehedi{
+    text-align: center;
+    margin-top: 0;
+}
+ .section-container{
+    margin-bottom: 30px;
+ }
+
+
+ .footer-section{
+    display: flex;
+    
+    gap: 30px;
+    margin: 40px 120px;
+ }
+/* .mamun{
+    padding: right 20px; ;
+} */
+
+.cn{
+    padding-bottom: 30px;
+}
